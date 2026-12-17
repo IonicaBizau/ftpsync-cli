@@ -1,6 +1,6 @@
 {
   "name": "ftpsync-cli",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "Watch a local directory and push changes to an FTP, FTPS or SFTP server, instantly or on demand. Pull from the server too.",
   "main": "lib/index.js",
   "type": "module",
