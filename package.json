@@ -9,8 +9,19 @@
   },
   "files": [
     "bin/",
+    "app/",
     "lib/",
-    "src/"
+    "dist/",
+    "src/",
+    "scripts/",
+    "resources/",
+    "menu/",
+    "cli.js",
+    "index.js",
+    "index.d.ts",
+    "bloggify.js",
+    "bloggify.json",
+    "bloggify/"
   ],
   "scripts": {
     "test": "node --test test/*.test.js"
